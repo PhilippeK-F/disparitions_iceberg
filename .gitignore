@@ -1,0 +1,53 @@
+﻿# Environnement virtuel
+venv/
+ENV/
+env/
+
+# Données sensibles
+data/raw/*
+!data/raw/.gitkeep
+data/processed/*
+!data/processed/.gitkeep
+
+# Config & Secrets
+.env
+*.env.local
+config_secrets.json
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Python
+__pycache__/
+*.py[cod]
+*.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Streamlit
+.streamlit/secrets.toml
+logs/
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
